@@ -1,6 +1,6 @@
 # RBA: Representation Backdoor Attack on Personalized Federated Learning
 
-This repository is a PFLlib-based implementation for reproducing and extending the RBA attack on personalized federated learning.
+This repository is based on PFLlib (Apache-2.0) and extends it with RBA attack support.
 
 This project is centered on the RBA attack pipeline, including attack scheduling, attacker-side representation regularization, scaled malicious updates, backdoor evaluation, and optional aggregation defenses.
 

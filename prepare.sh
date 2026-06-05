@@ -1,6 +1,6 @@
-# # Install miniconda
-# wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh
-# sh Miniconda3-latest-Linux-x86_64.sh
+# Install miniconda
+wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh
+sh Miniconda3-latest-Linux-x86_64.sh
 
 # Configure ~/.bashrc
 echo alias p=\"ps -aux|grep zhangjq|grep 'python -u'\" >> ~/.bashrc
